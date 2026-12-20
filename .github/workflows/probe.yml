@@ -1,0 +1,23 @@
+name: mpc-probe
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Probe MPC bundle
+        run: node probe.mjs | tee probe.log
+      - name: Commit result
+        run: |
+          git config user.name "mpc-probe"
+          git config user.email "mpc-probe@users.noreply.github.com"
+          git add probe-result.json probe.log
+          git commit -m "probe result" || echo "nothing to commit"
+          git push
