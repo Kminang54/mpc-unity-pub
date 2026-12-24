@@ -1,0 +1,1 @@
+{"name":"mpc-daily-ci","private":true,"type":"module","dependencies":{"ethers":"^6.18.0","puppeteer":"^23.11.1","puppeteer-extra":"^3.3.6","puppeteer-extra-plugin-stealth":"^2.11.2"}}
