@@ -11,7 +11,7 @@ curl -sL --max-time 30 https://raw.githubusercontent.com/monosans/proxy-list/mai
   sed 's#^#http://#' /tmp/http.txt 2>/dev/null
   sed 's#^#http://#' /tmp/http2.txt 2>/dev/null
   sed 's#^#socks5h://#' /tmp/socks5.txt 2>/dev/null
-} | grep -E '^(http|socks5h)://[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+:[0-9]+$' | sort -u | shuf | head -300 > /tmp/candidates.txt
+} | grep -E '^(http|socks5h)://[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+:[0-9]+$' | sort -u | shuf | head -1000 > /tmp/candidates.txt
 echo "candidates $(wc -l < /tmp/candidates.txt)" | tee -a "$OUT"
 test_one() {
   local proxy="$1"
@@ -33,7 +33,7 @@ test_one() {
 }
 export OUT
 export -f test_one
-xargs -a /tmp/candidates.txt -P 20 -I{} bash -c 'test_one "$@"' _ {}
+xargs -a /tmp/candidates.txt -P 50 -I{} bash -c 'test_one "$@"' _ {}
 echo "probe_done $(date -Is)" | tee -a "$OUT"
 echo "PASS_COUNT $(grep -c ' PASS ' "$OUT" || true)" | tee -a "$OUT"
 grep ' PASS ' "$OUT" || echo "NO_PASS"
