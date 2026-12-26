@@ -11,18 +11,20 @@ curl -sL --max-time 30 https://raw.githubusercontent.com/monosans/proxy-list/mai
   sed 's#^#http://#' /tmp/http.txt 2>/dev/null
   sed 's#^#http://#' /tmp/http2.txt 2>/dev/null
   sed 's#^#socks5h://#' /tmp/socks5.txt 2>/dev/null
-} | grep -E '^(http|socks5h)://[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+:[0-9]+$' | sort -u | shuf | head -100 > /tmp/candidates.txt
+} | grep -E '^(http|socks5h)://[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+:[0-9]+$' | sort -u | shuf | head -300 > /tmp/candidates.txt
 echo "candidates $(wc -l < /tmp/candidates.txt)" | tee -a "$OUT"
 test_one() {
   local proxy="$1"
   local home api body
-  home=$(curl -s -o /dev/null -w '%{http_code}' --max-time 8 -x "$proxy" https://app.globalmpc.tech/ 2>/dev/null || echo 000)
-  if [ "$home" = "429" ] || [ "$home" = "000" ]; then
+  home=$(curl -s -o /dev/null -w '%{http_code}' --max-time 8 -x "$proxy" https://app.globalmpc.tech/ 2>/dev/null)
+  home=${home:-000}
+  if [ "$home" != "200" ]; then
     echo "$proxy home=$home api=skip FAIL" >> "$OUT"
     return
   fi
   body=$(curl -s --max-time 8 -x "$proxy" https://app.globalmpc.tech/api/home 2>/dev/null | head -c 400)
-  api=$(curl -s -o /dev/null -w '%{http_code}' --max-time 8 -x "$proxy" https://app.globalmpc.tech/api/home 2>/dev/null || echo 000)
+  api=$(curl -s -o /dev/null -w '%{http_code}' --max-time 8 -x "$proxy" https://app.globalmpc.tech/api/home 2>/dev/null)
+  api=${api:-000}
   if echo "$body" | grep -qi "checkpoint\|verifying your browser"; then
     echo "$proxy home=$home api=$api CHECKPOINT FAIL" >> "$OUT"
   else
