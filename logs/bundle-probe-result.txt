@@ -1,7 +1,149 @@
-=== bundle-probe 2026-12-27T19:51:06Z ===
-Homepage: https://app.globalmpc.tech/
+=== bundle-probe v2 2026-12-27T19:57:15Z ===
+-- attempt path=/robots.txt variant=chrome --
+HTTP 429 size=25568 https://app.globalmpc.tech/robots.txt
+content-type: text/html; charset=utf-8
+server: cloudflare
+cf-ray: a70ae4ab8b714ea4-LAX
+<title>Vercel Security Checkpoint</title>
+-- attempt path=/robots.txt variant=http11 --
+HTTP 429 size=25568 https://app.globalmpc.tech/robots.txt
+Content-Type: text/html; charset=utf-8
+Server: cloudflare
+Cf-Ray: a70ae4de8fa5f596-LAX
+<title>Vercel Security Checkpoint</title>
+-- attempt path=/robots.txt variant=safari --
+HTTP 429 size=25568 https://app.globalmpc.tech/robots.txt
+content-type: text/html; charset=utf-8
+server: cloudflare
+cf-ray: a70ae5114d1c6921-LAX
+<title>Vercel Security Checkpoint</title>
+-- attempt path=/favicon.ico variant=chrome --
+HTTP 429 size=25568 https://app.globalmpc.tech/favicon.ico
+content-type: text/html; charset=utf-8
+server: cloudflare
+cf-ray: a70ae5636cb0515a-LAX
+<title>Vercel Security Checkpoint</title>
+-- attempt path=/favicon.ico variant=http11 --
+HTTP 429 size=25568 https://app.globalmpc.tech/favicon.ico
+Content-Type: text/html; charset=utf-8
+Server: cloudflare
+Cf-Ray: a70ae5968c072ae0-LAX
+<title>Vercel Security Checkpoint</title>
+-- attempt path=/favicon.ico variant=safari --
+HTTP 429 size=25568 https://app.globalmpc.tech/favicon.ico
+content-type: text/html; charset=utf-8
+server: cloudflare
+cf-ray: a70ae5c928ad7284-LAX
+<title>Vercel Security Checkpoint</title>
+-- attempt path=/ variant=chrome --
 HTTP 429 size=25568 https://app.globalmpc.tech/
-=== chunks found in homepage (0) ===
-=== second-level chunks referenced by downloaded chunks ===
-=== summary of all projectId 32-hex candidates ===
+content-type: text/html; charset=utf-8
+server: cloudflare
+cf-ray: a70ae61b59032ae9-LAX
+<title>Vercel Security Checkpoint</title>
+-- attempt path=/ variant=http11 --
+HTTP 429 size=25568 https://app.globalmpc.tech/
+Content-Type: text/html; charset=utf-8
+Server: cloudflare
+Cf-Ray: a70ae64e68fac10b-LAX
+<title>Vercel Security Checkpoint</title>
+-- attempt path=/ variant=safari --
+HTTP 429 size=25568 https://app.globalmpc.tech/
+content-type: text/html; charset=utf-8
+server: cloudflare
+cf-ray: a70ae6815993de0b-LAX
+<title>Vercel Security Checkpoint</title>
+-- attempt path=/login variant=chrome --
+HTTP 429 size=25568 https://app.globalmpc.tech/login
+content-type: text/html; charset=utf-8
+server: cloudflare
+cf-ray: a70ae6d3b8a7dc36-LAX
+<title>Vercel Security Checkpoint</title>
+-- attempt path=/login variant=http11 --
+HTTP 429 size=25568 https://app.globalmpc.tech/login
+Content-Type: text/html; charset=utf-8
+Server: cloudflare
+Cf-Ray: a70ae7068b9a3f13-LAX
+<title>Vercel Security Checkpoint</title>
+-- attempt path=/login variant=safari --
+HTTP 429 size=25568 https://app.globalmpc.tech/login
+content-type: text/html; charset=utf-8
+server: cloudflare
+cf-ray: a70ae7394b83dcc7-LAX
+<title>Vercel Security Checkpoint</title>
+-- attempt path=/auth/login variant=chrome --
+HTTP 429 size=25568 https://app.globalmpc.tech/auth/login
+content-type: text/html; charset=utf-8
+server: cloudflare
+cf-ray: a70ae78b4a63d2bd-LAX
+<title>Vercel Security Checkpoint</title>
+-- attempt path=/auth/login variant=http11 --
+HTTP 429 size=25568 https://app.globalmpc.tech/auth/login
+Content-Type: text/html; charset=utf-8
+Server: cloudflare
+Cf-Ray: a70ae7be0a514b94-LAX
+<title>Vercel Security Checkpoint</title>
+-- attempt path=/auth/login variant=safari --
+HTTP 429 size=25568 https://app.globalmpc.tech/auth/login
+content-type: text/html; charset=utf-8
+server: cloudflare
+cf-ray: a70ae7f0d87a69c2-LAX
+<title>Vercel Security Checkpoint</title>
+-- attempt path=/dashboard variant=chrome --
+HTTP 429 size=25568 https://app.globalmpc.tech/dashboard
+content-type: text/html; charset=utf-8
+server: cloudflare
+cf-ray: a70ae842e818194a-LAX
+<title>Vercel Security Checkpoint</title>
+-- attempt path=/dashboard variant=http11 --
+HTTP 429 size=25568 https://app.globalmpc.tech/dashboard
+Content-Type: text/html; charset=utf-8
+Server: cloudflare
+Cf-Ray: a70ae87599bc6300-LAX
+<title>Vercel Security Checkpoint</title>
+-- attempt path=/dashboard variant=safari --
+HTTP 429 size=25568 https://app.globalmpc.tech/dashboard
+content-type: text/html; charset=utf-8
+server: cloudflare
+cf-ray: a70ae8a88e334113-LAX
+<title>Vercel Security Checkpoint</title>
+-- attempt path=/ variant=chrome --
+HTTP 429 size=25568 https://app.globalmpc.tech/
+content-type: text/html; charset=utf-8
+server: cloudflare
+cf-ray: a70ae8fa9bf81036-LAX
+<title>Vercel Security Checkpoint</title>
+-- attempt path=/ variant=http11 --
+HTTP 429 size=25568 https://app.globalmpc.tech/
+Content-Type: text/html; charset=utf-8
+Server: cloudflare
+Cf-Ray: a70ae92d7c4d47fc-LAX
+<title>Vercel Security Checkpoint</title>
+-- attempt path=/ variant=safari --
+HTTP 429 size=25568 https://app.globalmpc.tech/
+content-type: text/html; charset=utf-8
+server: cloudflare
+cf-ray: a70ae9604bff69aa-LAX
+<title>Vercel Security Checkpoint</title>
+-- attempt path=/ variant=chrome --
+HTTP 429 size=25568 https://app.globalmpc.tech/
+content-type: text/html; charset=utf-8
+server: cloudflare
+cf-ray: a70ae9b24a3c9e1f-LAX
+<title>Vercel Security Checkpoint</title>
+-- attempt path=/ variant=http11 --
+HTTP 429 size=25568 https://app.globalmpc.tech/
+Content-Type: text/html; charset=utf-8
+Server: cloudflare
+Cf-Ray: a70ae9e5196c2eae-LAX
+<title>Vercel Security Checkpoint</title>
+-- attempt path=/ variant=safari --
+HTTP 429 size=25568 https://app.globalmpc.tech/
+content-type: text/html; charset=utf-8
+server: cloudflare
+cf-ray: a70aea17d85b7c5c-LAX
+<title>Vercel Security Checkpoint</title>
+=== chunks found (0) ===
+=== second-level chunks ===
+=== summary projectId 32-hex candidates ===
 === done ===
