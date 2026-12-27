@@ -1,0 +1,7 @@
+=== bundle-probe 2026-12-27T19:51:06Z ===
+Homepage: https://app.globalmpc.tech/
+HTTP 429 size=25568 https://app.globalmpc.tech/
+=== chunks found in homepage (0) ===
+=== second-level chunks referenced by downloaded chunks ===
+=== summary of all projectId 32-hex candidates ===
+=== done ===
