@@ -1,0 +1,24 @@
+name: bundle-probe
+"on":
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run bundle probe
+        run: |
+          mkdir -p logs
+          set -o pipefail
+          bash bundle-probe.sh 2>&1 | tee logs/bundle-probe-result.txt
+      - name: Commit result log
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add logs/bundle-probe-result.txt
+          git diff --cached --quiet || git commit -m "bundle-probe result [skip ci]"
+          git push
